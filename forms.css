@@ -1,0 +1,42 @@
+body {
+    background-color: #c9cfd4;
+}
+
+.dropdown-menu {
+    display: block;
+    width: 350px;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.form-label {
+    font-weight: 500;
+}
+.form-control {
+    padding: 10px;
+}
+.btn {
+    padding: 8px 20px;
+    /* text-transform: capitalize; */
+    color:blueviolet;
+    background-color: #f0f0f0;
+}
+.btn-primary {
+    margin-right: 5px;
+}
+.dropdown-menu form {
+    padding: 25px ;
+}
+.mb-3 {
+    margin-bottom: 15px;
+}
+.container {
+    max-width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+   color: #c44e4e;
+}
